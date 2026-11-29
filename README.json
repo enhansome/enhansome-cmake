@@ -163,7 +163,7 @@
             "language": "CMake",
             "license": "MIT",
             "last_commit": "2026-11-27T23:47:11Z",
-            "open_issues": 1062,
+            "open_issues": 1065,
             "owner": "microsoft",
             "repo": "vcpkg",
             "stars": 27654,
@@ -194,11 +194,11 @@
             "id": 1335132,
             "language": "C++",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-20T21:17:45Z",
-            "open_issues": 443,
+            "last_commit": "2026-11-28T17:30:43Z",
+            "open_issues": 436,
             "owner": "ninja-build",
             "repo": "ninja",
-            "stars": 13391,
+            "stars": 13395,
             "topics": []
           },
           "first_seen": "2026-08-29T02:07:56.155Z"
@@ -248,7 +248,7 @@
             "open_issues": 172,
             "owner": "cpm-cmake",
             "repo": "CPM.cmake",
-            "stars": 4171,
+            "stars": 4172,
             "topics": [
               "builds",
               "c",
@@ -1642,7 +1642,7 @@
             "open_issues": 26,
             "owner": "TheLartians",
             "repo": "ModernCppStarter",
-            "stars": 5419,
+            "stars": 5420,
             "topics": [
               "bootstrap",
               "c",
@@ -2270,7 +2270,7 @@
             "open_issues": 25,
             "owner": "regen100",
             "repo": "cmake-language-server",
-            "stars": 409,
+            "stars": 410,
             "topics": []
           },
           "first_seen": "2026-08-29T02:07:56.155Z"
@@ -2716,7 +2716,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T01:55:36.077Z",
+    "last_updated": "2026-11-29T00:31:30.361Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome CMake resources, scripts, modules and examples.",
@@ -2728,7 +2728,7 @@
       "open_issues": 5,
       "owner": "onqtam",
       "repo": "awesome-cmake",
-      "stars": 5453,
+      "stars": 5454,
       "topics": [
         "awesome",
         "awesome-list",
