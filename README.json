@@ -163,10 +163,10 @@
             "language": "CMake",
             "license": "MIT",
             "last_commit": "2026-11-27T23:47:11Z",
-            "open_issues": 1065,
+            "open_issues": 1077,
             "owner": "microsoft",
             "repo": "vcpkg",
-            "stars": 27654,
+            "stars": 27658,
             "topics": [
               "c",
               "cmake",
@@ -195,10 +195,10 @@
             "language": "C++",
             "license": "Apache-2.0",
             "last_commit": "2026-11-28T17:30:43Z",
-            "open_issues": 436,
+            "open_issues": 437,
             "owner": "ninja-build",
             "repo": "ninja",
-            "stars": 13395,
+            "stars": 13397,
             "topics": []
           },
           "first_seen": "2026-08-29T02:07:56.155Z"
@@ -245,10 +245,10 @@
             "language": "CMake",
             "license": "MIT",
             "last_commit": "2026-09-24T19:23:04Z",
-            "open_issues": 172,
+            "open_issues": 173,
             "owner": "cpm-cmake",
             "repo": "CPM.cmake",
-            "stars": 4172,
+            "stars": 4173,
             "topics": [
               "builds",
               "c",
@@ -348,8 +348,8 @@
             "id": 52641298,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-02T22:42:26Z",
-            "open_issues": 51,
+            "last_commit": "2026-11-29T22:52:34Z",
+            "open_issues": 50,
             "owner": "pfultz2",
             "repo": "cget",
             "stars": 464,
@@ -1607,7 +1607,7 @@
             "open_issues": 30,
             "owner": "ttroy50",
             "repo": "cmake-examples",
-            "stars": 13076,
+            "stars": 13075,
             "topics": [
               "boost",
               "catch",
@@ -2007,7 +2007,7 @@
             "open_issues": 2,
             "owner": "arnavb",
             "repo": "cpp14-project-template",
-            "stars": 67,
+            "stars": 68,
             "topics": [
               "appveyor",
               "cmake",
@@ -2716,7 +2716,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T00:31:30.361Z",
+    "last_updated": "2026-11-30T01:16:24.292Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome CMake resources, scripts, modules and examples.",
