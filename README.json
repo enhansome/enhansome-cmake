@@ -162,11 +162,11 @@
             "id": 68312233,
             "language": "CMake",
             "license": "MIT",
-            "last_commit": "2026-11-27T23:47:11Z",
-            "open_issues": 1077,
+            "last_commit": "2026-12-01T07:57:32Z",
+            "open_issues": 1055,
             "owner": "microsoft",
             "repo": "vcpkg",
-            "stars": 27658,
+            "stars": 27663,
             "topics": [
               "c",
               "cmake",
@@ -198,7 +198,7 @@
             "open_issues": 437,
             "owner": "ninja-build",
             "repo": "ninja",
-            "stars": 13397,
+            "stars": 13400,
             "topics": []
           },
           "first_seen": "2026-08-29T02:07:56.155Z"
@@ -215,11 +215,11 @@
             "id": 47190624,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-27T09:56:48Z",
-            "open_issues": 469,
+            "last_commit": "2026-11-30T16:04:43Z",
+            "open_issues": 456,
             "owner": "conan-io",
             "repo": "conan",
-            "stars": 9567,
+            "stars": 9565,
             "topics": [
               "c",
               "cmake",
@@ -352,7 +352,7 @@
             "open_issues": 50,
             "owner": "pfultz2",
             "repo": "cget",
-            "stars": 464,
+            "stars": 465,
             "topics": [
               "c",
               "cget",
@@ -1759,7 +1759,7 @@
             "open_issues": 24,
             "owner": "cginternals",
             "repo": "cmake-init",
-            "stars": 942,
+            "stars": 943,
             "topics": [
               "c-plus-plus",
               "c-plus-plus-11",
@@ -2526,8 +2526,8 @@
             "id": 774482172,
             "language": "CMake",
             "license": "LGPL-3.0",
-            "last_commit": "2026-11-26T15:03:49Z",
-            "open_issues": 20,
+            "last_commit": "2026-11-30T14:31:25Z",
+            "open_issues": 19,
             "owner": "HEP-SoC",
             "repo": "SoCMake",
             "stars": 52,
@@ -2605,11 +2605,11 @@
             "id": 1198922986,
             "language": "Rust",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-23T12:08:38Z",
-            "open_issues": 23,
+            "last_commit": "2026-11-30T12:08:25Z",
+            "open_issues": 28,
             "owner": "cmakefmt",
             "repo": "cmakefmt",
-            "stars": 36,
+            "stars": 35,
             "topics": []
           },
           "first_seen": "2026-08-29T02:07:56.155Z"
@@ -2716,7 +2716,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T01:16:24.292Z",
+    "last_updated": "2026-12-01T08:55:45.330Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome CMake resources, scripts, modules and examples.",
